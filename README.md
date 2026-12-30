@@ -13,6 +13,17 @@ Interface in Italian, English, French and Spanish. Works on screens from 800×60
 (F11). The full guide is `Ryokan_Guide_EN.pdf` (Italian `Guida_Ryokan_IT.pdf`, French `Guide_Ryokan_FR.pdf`, Spanish
 `Guia_Ryokan_ES.pdf`).
 
+## Screenshots
+
+<p>
+<img src="docs/screenshots/title.jpg" alt="Title screen" title="Title screen" width="49%">
+<img src="docs/screenshots/temari.jpg" alt="Temari: the ball fills with colour while the mind is still" title="Temari: the ball fills with colour while the mind is still" width="49%">
+<img src="docs/screenshots/lantern.jpg" alt="Lantern: the light grows while the mind stays on the task" title="Lantern: the light grows while the mind stays on the task" width="49%">
+<img src="docs/screenshots/breath.jpg" alt="Breath: the moon guides the breath, the graph shows the heart wave" title="Breath: the moon guides the breath, the graph shows the heart wave" width="49%">
+<img src="docs/screenshots/temari-end.jpg" alt="End of a Temari game, with a poem by Ryōkan" title="End of a Temari game, with a poem by Ryōkan" width="49%">
+<img src="docs/screenshots/diary.jpg" alt="Diary: games, calendar, progress and collection" title="Diary: games, calendar, progress and collection" width="49%">
+</p>
+
 ## What Ryōkan is, and what it is not
 
 Ryōkan rests on published studies and says where. Each game rewards a measure that the literature links to the
