@@ -1,0 +1,93 @@
+{
+ "nota": "righe di un controllo del contatto vero, usate solo per la schermata della guida",
+ "righe": [
+  {
+   "posizione": "O1",
+   "segnale_uV": 4.5,
+   "ronzio50_uV": 35.8,
+   "saturato": 0.0,
+   "mascella_x": 13.9,
+   "soglia_segnale_uV": 60,
+   "soglia_ronzio_uV": 35,
+   "soglia_mascella_x": 1.5,
+   "esito": "ronzio"
+  },
+  {
+   "posizione": "O2",
+   "segnale_uV": 6.4,
+   "ronzio50_uV": 12.9,
+   "saturato": 0.0,
+   "mascella_x": 20.4,
+   "soglia_segnale_uV": 60,
+   "soglia_ronzio_uV": 35,
+   "soglia_mascella_x": 1.5,
+   "esito": "buono"
+  },
+  {
+   "posizione": "Pz",
+   "segnale_uV": 4.2,
+   "ronzio50_uV": 15.5,
+   "saturato": 0.0,
+   "mascella_x": 27.8,
+   "soglia_segnale_uV": 60,
+   "soglia_ronzio_uV": 35,
+   "soglia_mascella_x": 3,
+   "esito": "buono"
+  },
+  {
+   "posizione": "Cz",
+   "segnale_uV": 6.4,
+   "ronzio50_uV": 11.5,
+   "saturato": 0.0,
+   "mascella_x": 31.4,
+   "soglia_segnale_uV": 60,
+   "soglia_ronzio_uV": 35,
+   "soglia_mascella_x": 3,
+   "esito": "buono"
+  },
+  {
+   "posizione": "Fz",
+   "segnale_uV": 7.8,
+   "ronzio50_uV": 45.0,
+   "saturato": 0.0,
+   "mascella_x": 27.8,
+   "soglia_segnale_uV": 60,
+   "soglia_ronzio_uV": 35,
+   "soglia_mascella_x": 3,
+   "esito": "ronzio"
+  },
+  {
+   "posizione": "AF7",
+   "segnale_uV": 8.0,
+   "ronzio50_uV": 12.0,
+   "saturato": 0.0,
+   "mascella_x": 45.8,
+   "soglia_segnale_uV": 150,
+   "soglia_ronzio_uV": 35,
+   "soglia_mascella_x": 3,
+   "esito": "buono"
+  },
+  {
+   "posizione": "AF8",
+   "segnale_uV": 8.4,
+   "ronzio50_uV": 13.3,
+   "saturato": 0.0,
+   "mascella_x": 25.7,
+   "soglia_segnale_uV": 150,
+   "soglia_ronzio_uV": 35,
+   "soglia_mascella_x": 3,
+   "esito": "buono"
+  },
+  {
+   "posizione": "FCz",
+   "segnale_uV": 5.4,
+   "ronzio50_uV": 43.1,
+   "saturato": 0.0,
+   "mascella_x": 29.7,
+   "soglia_segnale_uV": 60,
+   "soglia_ronzio_uV": 35,
+   "soglia_mascella_x": 3,
+   "esito": "ronzio"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+Ryōkan
+Copyright (C) 2026 Davide Casciano
+
+Required Notice: Copyright (C) 2026 Davide Casciano (https://davide.casciano.info)
+
+Only the English text of the licences is legally binding. The notices in Italian, French and
+Spanish below are summaries for the reader.
+
+[EN] Ryōkan's code (the .py files in ryokan/ and strumenti/) is licensed under the PolyForm
+Noncommercial License 1.0.0, whose full text follows. It may be used, studied, modified and
+shared for non-commercial purposes (personal use, study, research, non-profit organisations),
+keeping this notice. Commercial use requires the author's permission. The software is provided
+as is, without warranty (see "No Liability"). Interface texts (ryokan/testi/), poem
+translations, guides and documents (the guides Ryokan_Guide_EN.docx, Guida_Ryokan_IT.docx,
+Guide_Ryokan_FR.docx, Guia_Ryokan_ES.docx, the README files and the credits), the original
+artwork and the menu music (ryokan/risorse/suoni/musica.ogg) are licensed under Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0), full text in
+LICENSE-CC-BY-NC-SA-4.0.txt. Third-party resources and libraries keep their own licences:
+see CREDITS_EN.md.
+
+[IT] Il codice di Ryōkan (i file .py nelle cartelle ryokan/ e strumenti/) è distribuito con la
+licenza PolyForm Noncommercial 1.0.0, il cui testo integrale in inglese segue qui sotto. Si può
+usare, studiare, modificare e condividere per scopi non commerciali (uso personale, studio,
+ricerca, enti senza scopo di lucro), mantenendo questo avviso. Per un uso commerciale serve il
+permesso dell'autore. Il programma è fornito così com'è, senza garanzie («No Liability»).
+Testi dell'interfaccia, traduzioni delle poesie, guide e documenti, grafica originale e musica
+dei menu: Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0
+(CC BY-NC-SA 4.0), testo integrale in LICENSE-CC-BY-NC-SA-4.0.txt. Le risorse e le librerie
+di terzi restano sotto le loro licenze: vedi CREDITI_IT.md.
+
+[FR] Le code de Ryōkan (les fichiers .py des dossiers ryokan/ et strumenti/) est distribué sous
+la licence PolyForm Noncommercial 1.0.0, dont le texte intégral en anglais suit. On peut
+l'utiliser, l'étudier, le modifier et le partager à des fins non commerciales (usage personnel,
+étude, recherche, organismes sans but lucratif), en conservant cet avis. Un usage commercial
+demande l'autorisation de l'auteur. Le logiciel est fourni tel quel, sans garantie
+(« No Liability »). Textes de l'interface, traductions des poèmes, guides et documents,
+graphisme original et musique des menus : Creative Commons Attribution - Pas d'utilisation
+commerciale - Partage dans les mêmes conditions 4.0 (CC BY-NC-SA 4.0), texte intégral dans
+LICENSE-CC-BY-NC-SA-4.0.txt. Les ressources et bibliothèques de tiers gardent leurs propres
+licences : voir CREDITS_FR.md.
+
+[ES] El código de Ryōkan (los archivos .py de las carpetas ryokan/ y strumenti/) se distribuye
+con la licencia PolyForm Noncommercial 1.0.0, cuyo texto íntegro en inglés sigue a
+continuación. Se puede usar, estudiar, modificar y compartir con fines no comerciales (uso
+personal, estudio, investigación, entidades sin ánimo de lucro), conservando este aviso. Para
+un uso comercial hace falta el permiso del autor. El programa se ofrece tal cual, sin garantías
+(«No Liability»). Textos de la interfaz, traducciones de los poemas, guías y documentos,
+gráficos originales y música de los menús: Creative Commons Atribución - No Comercial -
+Compartir Igual 4.0 (CC BY-NC-SA 4.0), texto íntegro en LICENSE-CC-BY-NC-SA-4.0.txt. Los
+recursos y librerías de terceros conservan sus propias licencias: ver CREDITOS_ES.md.
+
+=====================================================================================
+
+# PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+## Acceptance
+
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to [Distribution License](#distribution-license) and make changes or new works based on the software according to [Changes and New Works License](#changes-and-new-works-license).
+
+## Distribution License
+
+The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by [Changes and New Works License](#changes-and-new-works-license).
+
+## Notices
+
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.  For example:
+
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.
+
+**You** refers to the individual or entity agreeing to these terms.
+
+**Your company** is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.  **Control** means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the software under these terms.
+
+**Use** means anything you do with the software requiring one of your licenses.
