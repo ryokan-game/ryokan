@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.docx
+dist/
+_to_delete/
+strumenti/schermate/
+impostazioni/
