@@ -11,8 +11,8 @@ Noncommercial License 1.0.0, whose full text follows. It may be used, studied, m
 shared for non-commercial purposes (personal use, study, research, non-profit organisations),
 keeping this notice. Commercial use requires the author's permission. The software is provided
 as is, without warranty (see "No Liability"). Interface texts (ryokan/testi/), poem
-translations, guides and documents (the guides Ryokan_Guide_EN.docx, Guida_Ryokan_IT.docx,
-Guide_Ryokan_FR.docx, Guia_Ryokan_ES.docx, the README files and the credits), the original
+translations, guides and documents (the guides Ryokan_Guide_EN.pdf, Guida_Ryokan_IT.pdf,
+Guide_Ryokan_FR.pdf, Guia_Ryokan_ES.pdf, the README files and the credits), the original
 artwork and the menu music (ryokan/risorse/suoni/musica.ogg) are licensed under Creative
 Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0), full text in
 LICENSE-CC-BY-NC-SA-4.0.txt. Third-party resources and libraries keep their own licences:
