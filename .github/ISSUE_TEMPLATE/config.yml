@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "Email privata · Private email"
+  - name: "Private email · Email privata"
     url: "mailto:ryokan@spaceof.info"
-    about: "Per scrivere senza account GitHub o per mandare dati di una partita richiesti dallo sviluppatore · To write without a GitHub account or to send game data the developer asked for"
+    about: "To write without a GitHub account or to send game data the developer asked for · Per scrivere senza account GitHub o per mandare dati di una partita richiesti dallo sviluppatore"

@@ -1,30 +1,30 @@
 name: "Idea / Suggestion / Idée / Idea"
-description: "Una proposta per il gioco · A proposal for the game · Une proposition · Una propuesta"
-labels: ["suggerimento"]
+description: "A proposal for the game · Una proposta per il gioco · Une proposition · Una propuesta"
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Le segnalazioni qui sono **pubbliche**. · Reports here are **public**.
+        Reports here are **public**. · Le segnalazioni qui sono **pubbliche**.
   - type: textarea
     id: idea
     attributes:
-      label: "L'idea · The idea"
+      label: "The idea · L'idea"
     validations:
       required: true
   - type: textarea
     id: perche
     attributes:
-      label: "Perché sarebbe utile · Why it would help"
+      label: "Why it would help · Perché sarebbe utile"
   - type: textarea
     id: tecnico
     attributes:
-      label: "Informazioni tecniche · Technical information"
+      label: "Technical information · Informazioni tecniche"
       render: markdown
   - type: checkboxes
     id: dati
     attributes:
-      label: "Dati personali · Personal data"
+      label: "Personal data · Dati personali"
       options:
-        - label: "Non ho allegato dati delle partite né dati che mi identificano · I have not attached game data or data that identify me"
+        - label: "I have not attached game data or data that identify me · Non ho allegato dati delle partite né dati che mi identificano"
           required: true

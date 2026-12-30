@@ -1,32 +1,32 @@
-name: "Problema / Problem / Problème / Problema"
-description: "Qualcosa non funziona · Something does not work · Quelque chose ne marche pas · Algo no funciona"
+name: "Problem / Problema / Problème / Problema"
+description: "Something does not work · Qualcosa non funziona · Quelque chose ne marche pas · Algo no funciona"
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Le segnalazioni qui sono **pubbliche**. Non allegare file delle partite, registrazioni EEG o del battito.
         Reports here are **public**. Do not attach game files or EEG or heart-rate recordings.
+        Le segnalazioni qui sono **pubbliche**. Non allegare file delle partite, registrazioni EEG o del battito.
   - type: textarea
     id: successo
     attributes:
-      label: "Cosa è successo · What happened"
+      label: "What happened · Cosa è successo"
     validations:
       required: true
   - type: textarea
     id: atteso
     attributes:
-      label: "Cosa ti aspettavi · What you expected"
+      label: "What you expected · Cosa ti aspettavi"
   - type: textarea
     id: tecnico
     attributes:
-      label: "Informazioni tecniche · Technical information"
-      description: "Il pulsante «Segnala un problema» del gioco riempie questo campo. · The game's «Report a problem» button fills this in."
+      label: "Technical information · Informazioni tecniche"
+      description: "The game's «Report a problem» button fills this in. · Il pulsante «Segnala un problema» del gioco riempie questo campo."
       render: markdown
   - type: checkboxes
     id: dati
     attributes:
-      label: "Dati personali · Personal data"
+      label: "Personal data · Dati personali"
       options:
-        - label: "Non ho allegato dati delle partite né dati che mi identificano · I have not attached game data or data that identify me"
+        - label: "I have not attached game data or data that identify me · Non ho allegato dati delle partite né dati che mi identificano"
           required: true
