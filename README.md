@@ -2,6 +2,10 @@
 
 Games of stillness and attention with the mind and the heart, in the village of the monk Ryōkan. For the NeuroPawn Knight Board EEG and a chest heart rate sensor.
 
+### ⬇ [Download Ryōkan for Windows, Linux and macOS](https://github.com/ryokan-game/ryokan/releases/latest)
+
+Portable packages with everything included, nothing to install: on that page open **Assets** and choose the file for your system.
+
 **NeuroPawn Knight Board**: <https://www.neuropawn.tech/> · community: <https://discord.gg/Z4nXJreqXu>
 
 - **Temari** (stillness): a temari is a hand-embroidered ball. It stays still on the horizon and fills with colour while the Alpha at the back of the head (O1, O2, Pz) stays high compared with your rest; snow and wind settle as the mind does.
